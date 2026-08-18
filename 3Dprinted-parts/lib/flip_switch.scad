@@ -14,7 +14,7 @@ module flip_switch_hole(keyed = true) {
 module flip_switch_base_plate(thickness = 0.2) {
     size = [18, 42];
 
-    translate([-0.5*size[0], -15, -thickness]) linear_extrude(thickness) {
+    translate([-0.5*size[0], -14.5, -thickness]) linear_extrude(thickness) {
         square(size);
     }
 }
